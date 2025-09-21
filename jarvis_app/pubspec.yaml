@@ -1,0 +1,21 @@
+name: jarvis_app
+description: Minimal Jarvis-style voice assistant
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  speech_to_text: ^5.8.0
+  flutter_tts: ^3.6.0
+  sqflite: ^2.2.5
+  path_provider: ^2.0.14
+  flutter_secure_storage: ^8.0.0
+  http: ^0.14.0
+  url_launcher: ^6.1.7
+
+flutter:
+  uses-material-design: true
